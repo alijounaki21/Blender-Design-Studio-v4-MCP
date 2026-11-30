@@ -1,0 +1,31 @@
+{
+  "phases": {
+    "architecture": 0.029,
+    "vacuum_melting": 0.066,
+    "hot_rolling": 0.066,
+    "characterization": 0.08,
+    "specimen_preparation": 0.043,
+    "analysis_furniture": 0.092,
+    "rest_room": 0.106,
+    "infrastructure": 0.075,
+    "lighting_cameras": 0.006,
+    "save_blend": 0.079,
+    "preview_render": 4.149
+  },
+  "counts": {
+    "MESH": 2656,
+    "FONT": 149,
+    "CURVE": 0,
+    "LIGHT": 44,
+    "CAMERA": 9,
+    "EMPTY": 38,
+    "TOTAL_OBJECTS": 2896,
+    "COLLECTIONS": 72,
+    "MATERIALS": 113,
+    "LIGHTS": 44
+  },
+  "blender_version": "5.3.0",
+  "total_seconds": 5.107,
+  "preview": "projects/METALLURGY_LABORATORY/preview_v2.png",
+  "blend": "projects/METALLURGY_LABORATORY/METALLURGY_LABORATORY_v2.blend"
+}

@@ -1,0 +1,12 @@
+[package]
+name = "blender-controller"
+version = "3.0.0"
+edition = "2021"
+description = "Safe, dependency-free Blender process controller for Blender Design Studio"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

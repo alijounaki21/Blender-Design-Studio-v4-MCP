@@ -1,0 +1,443 @@
+{
+  "project": "METALLURGY_LABORATORY",
+  "blender_version": "5.3.0",
+  "timestamp": "2026-11-29T19:11:53",
+  "overall_status": "PASS",
+  "summary": {
+    "PASS": 42,
+    "FAIL": 0,
+    "WARN": 0,
+    "NOT_TESTED": 0
+  },
+  "checks": [
+    {
+      "check": "blend_saved",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "projects/METALLURGY_LABORATORY/METALLURGY_LABORATORY.blend"
+    },
+    {
+      "check": "engine",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "render engine = CYCLES"
+    },
+    {
+      "check": "cycles_device",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "cycles.device = CPU"
+    },
+    {
+      "check": "samples",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "cycles.samples = 64"
+    },
+    {
+      "check": "denoise",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "use_denoising = True"
+    },
+    {
+      "check": "resolution",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "1920x1080 @ 100%"
+    },
+    {
+      "check": "view_transform",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "AgX"
+    },
+    {
+      "check": "units_metric",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "unit system = METRIC"
+    },
+    {
+      "check": "hierarchy_root",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "11 children; missing=[]"
+    },
+    {
+      "check": "object_count",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "1512 mesh objects, 1644 total"
+    },
+    {
+      "check": "equipment_casting_station",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "6/6 present; missing=[]"
+    },
+    {
+      "check": "equipment_rolling_mill",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "7/7 present; missing=[]"
+    },
+    {
+      "check": "equipment_metallographic_microscope",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "3/3 present; missing=[]"
+    },
+    {
+      "check": "equipment_specimen_preparation",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "4/4 present; missing=[]"
+    },
+    {
+      "check": "equipment_characterization",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "4/4 present; missing=[]"
+    },
+    {
+      "check": "equipment_furniture",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "5/5 present; missing=[]"
+    },
+    {
+      "check": "equipment_safety",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "2/2 present; missing=[]"
+    },
+    {
+      "check": "equipment_electrical",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "1/1 present; missing=[]"
+    },
+    {
+      "check": "zone_population_A",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "191 objects with prefix A_ (min 40)"
+    },
+    {
+      "check": "zone_population_B",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "320 objects with prefix B_ (min 40)"
+    },
+    {
+      "check": "zone_population_C",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "199 objects with prefix C_ (min 40)"
+    },
+    {
+      "check": "zone_population_D",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "147 objects with prefix D_ (min 40)"
+    },
+    {
+      "check": "zone_population_E",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "305 objects with prefix E_ (min 60)"
+    },
+    {
+      "check": "zone_population_F",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "166 objects with prefix F_ (min 40)"
+    },
+    {
+      "check": "zone_population_S",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "62 objects with prefix S_ (min 15)"
+    },
+    {
+      "check": "zone_population_L",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "22 objects with prefix L_ (min 8)"
+    },
+    {
+      "check": "material_count",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "60 materials"
+    },
+    {
+      "check": "materials_assigned",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "0 mesh objects without material; e.g. []"
+    },
+    {
+      "check": "mesh_non_empty",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "0 empty meshes; e.g. []"
+    },
+    {
+      "check": "mesh_dimensions",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "0 degenerate meshes; e.g. []"
+    },
+    {
+      "check": "mesh_finite_coords",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "0 meshes with NaN/inf verts"
+    },
+    {
+      "check": "objects_inside_room",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "0 object centres outside room envelope; e.g. []"
+    },
+    {
+      "check": "floating_parts",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "0 unsupported objects (heuristic); e.g. []"
+    },
+    {
+      "check": "major_intersections",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "0 large AABB overlaps between different assemblies"
+    },
+    {
+      "check": "lights_present",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "17 lights"
+    },
+    {
+      "check": "cameras_present",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "6 cameras"
+    },
+    {
+      "check": "hero_camera_active",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "scene.camera = CAM_Hero"
+    },
+    {
+      "check": "hero_frames_key_equipment",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "casting/rolling/microscope in frame = True"
+    },
+    {
+      "check": "file_blend",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "METALLURGY_LABORATORY.blend 729603 bytes"
+    },
+    {
+      "check": "file_build_timings",
+      "status": "PASS",
+      "severity": "warning",
+      "detail": "build_timings.json"
+    },
+    {
+      "check": "preview_render",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "960x540 mean=0.4753 std=0.2571 dark=0.0011"
+    },
+    {
+      "check": "final_render",
+      "status": "PASS",
+      "severity": "error",
+      "detail": "1920x1080 mean=0.4717 std=0.2593 dark=0.0017"
+    }
+  ],
+  "metrics": {
+    "collection_object_counts": {
+      "02_CASTING_STATION": 5,
+      "03_ROLLING_MILL": 6,
+      "04_METALLOGRAPHIC_MICROSCOPE": 3,
+      "05_SPECIMEN_PREPARATION": 4,
+      "06_MATERIAL_CHARACTERIZATION": 5,
+      "07_LABORATORY_FURNITURE": 6,
+      "08_SAFETY_AND_INFRASTRUCTURE": 3,
+      "09_ELECTRICAL_AND_UTILITIES": 1,
+      "10_LABELS_AND_SIGNAGE": 1,
+      "11_LIGHTING_AND_CAMERAS": 17,
+      "ARCH_Ceiling": 60,
+      "ARCH_Floor": 20,
+      "ARCH_Wall_Details": 18,
+      "ARCH_Walls": 29,
+      "ARCH_Windows_Doors": 48,
+      "CAMERAS": 6,
+      "CAST_Extraction": 15,
+      "CAST_Furnace": 105,
+      "CAST_Platform": 36,
+      "CAST_Safety": 16,
+      "CAST_Tools": 19,
+      "CHAR_Balance": 18,
+      "CHAR_Bench": 19,
+      "CHAR_Furnace": 20,
+      "CHAR_Hardness": 27,
+      "CHAR_Metrology": 30,
+      "CHAR_Storage": 16,
+      "CHAR_Workstation": 29,
+      "ELEC_CableTrays": 75,
+      "ELEC_Conduit": 21,
+      "ELEC_Panels": 50,
+      "FURN_Benches": 74,
+      "FURN_Cabinets": 21,
+      "FURN_Sink": 15,
+      "FURN_Trolley": 19,
+      "FURN_Workstation": 37,
+      "LAB_Signs": 22,
+      "MICRO_Bench": 47,
+      "MICRO_Scope": 81,
+      "MICRO_Workstation": 71,
+      "PREP_Bench": 31,
+      "PREP_Cutting": 20,
+      "PREP_Polishing": 21,
+      "PREP_Storage": 75,
+      "ROLL_Controls": 26,
+      "ROLL_Drive": 46,
+      "ROLL_Frame": 137,
+      "ROLL_Guards": 16,
+      "ROLL_Rolls": 25,
+      "ROLL_Tables": 70,
+      "SAFE_Extraction": 16,
+      "SAFE_Fire": 16,
+      "SAFE_PPE": 18,
+      "SAFE_Signage": 12
+    },
+    "objects_by_type": {
+      "MESH": 1512,
+      "FONT": 75,
+      "EMPTY": 34,
+      "LIGHT": 17,
+      "CAMERA": 6
+    },
+    "total_objects": 1644,
+    "mesh_objects": 1512,
+    "equipment": {
+      "casting_station": {
+        "required": 6,
+        "missing": []
+      },
+      "rolling_mill": {
+        "required": 7,
+        "missing": []
+      },
+      "metallographic_microscope": {
+        "required": 3,
+        "missing": []
+      },
+      "specimen_preparation": {
+        "required": 4,
+        "missing": []
+      },
+      "characterization": {
+        "required": 4,
+        "missing": []
+      },
+      "furniture": {
+        "required": 5,
+        "missing": []
+      },
+      "safety": {
+        "required": 2,
+        "missing": []
+      },
+      "electrical": {
+        "required": 1,
+        "missing": []
+      }
+    },
+    "zone_prefix_counts": {
+      "A_": 191,
+      "B_": 320,
+      "C_": 199,
+      "D_": 147,
+      "E_": 305,
+      "F_": 166,
+      "S_": 62,
+      "L_": 22
+    },
+    "material_count": 60,
+    "outside_room": [],
+    "floating_candidates": [],
+    "intersections": [],
+    "lights": 17,
+    "cameras": 6,
+    "hero_framing": {
+      "casting_station": {
+        "ndc": [
+          0.161,
+          0.495
+        ],
+        "depth": 12.416,
+        "in_frame": true
+      },
+      "rolling_mill": {
+        "ndc": [
+          0.541,
+          0.535
+        ],
+        "depth": 15.033,
+        "in_frame": true
+      },
+      "metallographic_microscope": {
+        "ndc": [
+          0.22,
+          0.423
+        ],
+        "depth": 9.062,
+        "in_frame": true
+      },
+      "specimen_preparation": {
+        "ndc": [
+          0.781,
+          0.523
+        ],
+        "depth": 14.318,
+        "in_frame": true
+      },
+      "characterization": {
+        "ndc": [
+          0.87,
+          0.438
+        ],
+        "depth": 11.168,
+        "in_frame": true
+      }
+    },
+    "preview": {
+      "width": 960,
+      "height": 540,
+      "mean": 0.4753,
+      "std": 0.2571,
+      "dark_fraction": 0.0011,
+      "bytes": 645815
+    },
+    "final": {
+      "width": 1920,
+      "height": 1080,
+      "mean": 0.4717,
+      "std": 0.2593,
+      "dark_fraction": 0.0017,
+      "bytes": 2271102
+    }
+  },
+  "warnings": [],
+  "elapsed_seconds": 0.252
+}

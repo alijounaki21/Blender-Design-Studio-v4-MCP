@@ -1,0 +1,10 @@
+# Animation and motion direction
+
+- Convert duration to frames using fps (5 seconds at 24 fps = 120 frames, inclusive 1–120). Typically use 24 or 30 fps for cinematic/product work; keep timeline and render fps consistent.
+- Plan motivated beats: establish, reveal/action, settle/exit. Use anticipation, follow-through, overlap, staging, appealing arcs and appropriate timing. Avoid random motion and constant orbit as a universal default.
+- Use named parent empties, constraints, curve paths and reusable rigs. Separate transforms logically; use quaternions or deliberate Euler channels to avoid flips. Camera aim uses -Z forward/Y up.
+- Use eased Bezier motion for arrivals/departures and linear interpolation for constant-speed travel/spin; explicitly choose per-channel interpolation. Check the installed action API (legacy vs layered/slotted); do not assume `action.fcurves` exists.
+- For loops, duplicate endpoint at `end+1` and render only through `end`; test position, orientation and velocity across the seam. For non-loops, land on the intended pose and hold appropriately.
+- Inspect first/middle/last frames and extra complex beats. Test occlusion, collisions, floor contact, deformation, focus and crop. Bake physics only when needed and preserve caches. Preview at reduced resolution/samples; keep motion blur subtle. Validate evaluated transforms/geometry, not keyframe presence alone. If video is requested, render image sequences and encode at scene fps when available.
+
+**Production dependency:** Do not start complex animation before the static acceptance gate passes, unless the user explicitly requests uninterrupted staged work. Then continue only after static objective and visual gates pass. Follow the production playbook's complete Stage C rules: storyboard/state plan, unique camera-cut markers, baseline/transition/restore visibility, captured initial poses, pivot/clearance checks, evaluated poses and rendered beat samples. Do not swallow API failures. Full-resolution animation requires explicit user approval; preserve the exact final assembled state when reassembly is requested.

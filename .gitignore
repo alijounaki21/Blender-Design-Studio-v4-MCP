@@ -1,0 +1,26 @@
+# Rust build output
+**/target/
+
+# Python bytecode and caches
+**/__pycache__/
+*.py[cod]
+
+# Blender backup files (keep intentional .blend project files)
+*.blend1
+*.blend2
+
+# Local OpenCode configuration (use opencode.mcp.example.json as a template)
+opencode.json
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
